@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#020617;color:#f8fafc}a{color:inherit}
+.nav-wrap{position:sticky;top:0;z-index:20;display:flex;gap:1rem;justify-content:space-between;align-items:center;padding:1rem;background:#082f36cc;backdrop-filter:blur(8px)}
+nav{display:flex;gap:.4rem;flex-wrap:wrap}.nav-link{padding:.4rem .7rem;border-radius:999px;text-decoration:none;color:#cbd5e1}.active,.nav-link:hover{background:#f59e0b;color:#111827}
+.page{min-height:100vh;padding:1rem;background:radial-gradient(circle at top left,#0f766e33,transparent 30%),linear-gradient(130deg,#020617,#0f172a 55%,#052e2b)}
+.hero,.panel,.settings-card,.page-header,.bundle-card,.stat-card,.plan-card{border:1px solid #ffffff24;background:#0f172acc;border-radius:18px;padding:1rem;box-shadow:0 16px 40px #0007;animation:fade .4s ease both}
+.hero{text-align:center}.eyebrow{color:#5eead4;text-transform:uppercase;font-weight:800;letter-spacing:.1em}.hero-actions{display:flex;justify-content:center;gap:.7rem;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:.7rem 1rem;cursor:pointer;font-weight:800}.btn.primary{background:linear-gradient(135deg,#5eead4,#fbbf24);color:#022c22}.btn.secondary{background:#ffffff22;color:#fff}
+.stats-grid,.feature-grid,.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;margin:1rem 0}.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem}
+input,select,textarea{width:100%;padding:.65rem;border-radius:10px;border:1px solid #ffffff33;background:#020617;color:#e2e8f0}textarea{min-height:90px}
+.plan-price{font-size:1.8rem;color:#5eead4;font-weight:900}.featured-plan{border-color:#fbbf24}.badge{display:inline-block;background:#fbbf24;color:#111827;padding:.2rem .5rem;border-radius:999px;font-weight:800}
+.hover:hover,.plan-card:hover,.stat-card:hover{transform:translateY(-4px);transition:.2s}.success-box{background:#22c55e22;padding:.7rem;border-radius:10px}.warning-box{background:#f59e0b22;padding:.7rem;border-radius:10px}
+@keyframes fade{from{opacity:.1;transform:translateY(10px)}to{opacity:1;transform:none}}

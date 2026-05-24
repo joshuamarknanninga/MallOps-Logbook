@@ -1,0 +1,2 @@
+import ChecklistCard from '../components/ChecklistCard';
+export default function Checklists(){return <main className="page"><h1>Checklists</h1><section className="feature-grid"><ChecklistCard title="Opening Checklist" items={['Main entrances open','Escalators active','Lighting check','Security briefing logged']} /><ChecklistCard title="Closing Checklist" items={['Tenant sweep complete','Restrooms inspected','Perimeter secured','Final incident notes logged']} /></section></main>;}
